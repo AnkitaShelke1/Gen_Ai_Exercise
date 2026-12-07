@@ -1,0 +1,12 @@
+{
+  "pair_id": "lastname-pair3",
+  "strategy": "structured_comparison",
+  "model_output": {
+    "comparison": "Paper A conducted a large-scale preregistered multilab study (k = 36, N = 3,531) using a paradigmatic replication approach and found a nonsignificant ego-depletion effect (d = 0.06). Paper B conducted a preregistered multilab replication of a specific Stroop-antisaccade experiment across 12 labs (N = 1,775) and found a small but statistically significant ego-depletion effect (d = 0.10, increasing to d = 0.16 after exclusions).",
+    "conflicting_claim": "Paper A claims that preregistered analyses do not find evidence for a meaningful ego-depletion effect, whereas Paper B claims their multilab replication reveals a small, significant ego-depletion effect.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Both papers set out to test the existence and magnitude of the ego-depletion effect using multilab preregistered designs, but they arrived at opposing conclusions regarding statistical significance. Paper A's confirmatory tests yielded a nonsignificant effect favoring the null hypothesis, while Paper B found a statistically significant, albeit small, effect. These differing outcomes contribute to the ongoing debate over the robustness and reliability of the ego-depletion phenomenon."
+  },
+  "claim_correct": null,
+  "explanation_score_1_to_5": null
+}

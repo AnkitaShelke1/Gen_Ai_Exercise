@@ -1,0 +1,37 @@
+{
+    "pair_id": "pair_03",
+    "domain": "psychology",
+    "paper_a": {
+        "title": "A Multisite Preregistered Paradigmatic Test of the Ego-Depletion Effect",
+        "authors": [
+            "Kathleen D. Vohs1",
+            "Brandon J. Schmeichel2",
+            "Sophie Lohmann3,4",
+            "Quentin F. Gronau5",
+            "Anna"
+        ],
+        "year": 2021,
+        "doi_or_url": "https://research.vu.nl/ws/files/222809784/A_Multisite_Preregistered_Paradigmatic_Test_of_the_Ego_Depletion_Effect.pdfTest"
+    },
+    "paper_b": {
+        "title": "A Multilab Replication of the Ego Depletion Effect",
+        "authors": [
+            "Junhua Dang1",
+            "Paul Barker2",
+            "Anna Baumert3,4"
+        ],
+        "year": 2021,
+        "doi_or_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8186735/"
+    },
+    "conflicting_claim": "Whether performing an initial self-control task reliably impairs performance on a subsequent self-control task (the ego-depletion effect).",
+    "conflict_type": "Contradictory results",
+    "evidence_a": {
+        "source": "Abstract",
+        "findings": "Across 36 laboratories and 3,531 participants, the preregistered confirmatory analysis found no significant depletion effect (d = 0.06). Bayesian analyses favored the null hypothesis over the informed alternative."
+    },
+    "evidence_b": {
+        "source": "Abstract",
+        "findings": "Across 12 laboratories and 1,775 participants the study found a small but significant ego-depletion effect (d = 0.10). After excluding participants who may have responded randomly, the effect increased to d = 0.16."
+    },
+    "explanation": "The studies used different task combinations. Vohs et al. tested two paradigmatic procedures, while Dang et al. replicated a specific Stroop–antisaccade procedure. These methodological differences help explain the different results."
+}

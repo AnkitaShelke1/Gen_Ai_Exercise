@@ -1,0 +1,31 @@
+Association between Vitamin D Supplementation and Cancer Mortality: A Systematic Review and Meta-Analysis
+
+Abstract: Background: Vitamin D deficiency is related to increased cancer risk and deaths. However,
+whether vitamin D supplementation reduces cancer mortality remains unclear, and several randomized
+controlled trials yield inconsistent results. Methods: Medline, Embase, and the Cochrane Central
+Register of Controlled Trials were searched from their inception until 28 June 2022, for randomized
+controlled trials investigating vitamin D supplementation. Pooled relative risks (RRs) and their 95%
+confidence intervals (CIs) were estimated. Trials with vitamin D supplementation combined with
+calcium supplementation versus placebo alone and recruiting participants with cancer at baseline
+were excluded in the present study. Results: This study included 12 trials with a total of 72,669 participants.
+Vitamin D supplementation did not reduce overall cancer mortality (RR 0.96, 95% CI 0.80–1.16).
+However, vitamin D supplementation was associated with a reduction in lung cancer mortality (RR
+0.63, 95% CI 0.45–0.90). Conclusions: Vitamin D supplementation could not reduce cancer mortality
+in this highly purified meta-analysis. Further RCTs that evaluate the association between vitamin D
+supplementation and total cancer mortality are still needed.
+Keywords: Vitamin D supplementation; cancer mortality; cancer incidence; meta-analysis
+
+3.2. Cancer Mortality
+Of these, 6 RCTs with a total of 61,882 participants were included in the meta-analysis
+for cancer mortality [15,37,38,40,41,45]. Pooled RR showed that vitamin D supplementation
+did not reduce cancer mortality risk (RR 0.96, 95% CI: 0.80–1.16, I2 = 58%; Figure 2A). TSA
+analyses of cancer mortality showed that future trials are unlikely to change the pooled
+estimate (Figure 2B) [15]. The funnel plot revealed no evidence of publication bias for the
+overall cancer mortality (Figure S3).
+Subgroup analyses demonstrated that only participants with daily dosing vitamin D
+have lower cancer mortality compared with those dosing vitamin D intermittently (RR 0.84,
+95% CI 0.72–0.97, Table S2). All sensitivity analyses on cancer mortality were consistent
+with the main analyses, demonstrating vitamin D supplementation did not reduce cancer
+mortality (Table S3). For the site-specific cancer mortality, vitamin D supplementation
+significantly reduced lung cancer mortality (RR 0.63, 95% CI: 0.45–0.90, I2 = 0%) while the
+results of other outcomes were consistent with the overall cancer mortality (Figure 3).

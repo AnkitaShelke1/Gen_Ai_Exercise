@@ -1,0 +1,13 @@
+{
+  "pair_id": "lastname-pair1",
+  "strategy": "zero_shot",
+  "model_output": {
+    "conflicting_claim": "The papers disagree on the development-time cost and effort required for pair programming compared to solo programming.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A finds that pair programming incurs a relatively small development-time cost of only about 15% more than individual programming. In contrast, Paper B reports a substantially higher increase in effort of 84 percent for pairs compared to individuals."
+  },
+  "gold_conflict_type": "methodological_disagreement",
+  "type_correct": false,
+  "claim_correct": null,
+  "explanation_score_1_to_5": null
+}

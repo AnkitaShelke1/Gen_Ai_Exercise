@@ -1,0 +1,75 @@
+[
+  {
+    "pair_id": "lastname-pair1",
+    "strategy": "zero_shot",
+    "model_output": {
+      "conflicting_claim": "The papers disagree on the development-time cost and effort required for pair programming compared to solo programming.",
+      "conflict_type": "contradictory_results",
+      "explanation": "Paper A finds that pair programming incurs a relatively small development-time cost of only about 15% more than individual programming. In contrast, Paper B reports a substantially higher increase in effort of 84 percent for pairs compared to individuals."
+    },
+    "gold_conflict_type": "methodological_disagreement",
+    "type_correct": false,
+    "claim_correct": null,
+    "explanation_score_1_to_5": null
+  },
+  {
+    "pair_id": "lastname-pair1",
+    "strategy": "structured_comparison",
+    "model_output": {
+      "comparison": "Paper A investigates the costs and benefits of pair programming using interviews and a controlled experiment with university students, finding that pair programming increases development time by about 15% while reducing defects by 15% and improving design quality and satisfaction. Paper B investigates pair programming through a controlled experiment assessing effort, duration, and correctness across different system complexities, finding that pairs experienced an 84% increase in effort and an insignificant 7% increase in correctness overall, with significant effects moderated strictly by system complexity.",
+      "conflicting_claim": "Paper A claims that pair programming incurs only a modest 15% development-time cost while significantly reducing defects, whereas Paper B claims that pair programming results in a substantially higher increase in effort (84%) with only negligible overall improvements in correctness.",
+      "conflict_type": "contradictory_results",
+      "explanation": "The two papers directly disagree on the economic and efficiency trade-offs of pair programming. Paper A finds a small 15% time overhead that is easily offset by quality gains, while Paper B reports a much larger 84% increase in effort and insignificant overall improvements in correctness, concluding that outcomes are heavily moderated by task complexity rather than universally beneficial with low overhead."
+    },
+    "gold_conflict_type": "methodological_disagreement",
+    "type_correct": false,
+    "claim_correct": null,
+    "explanation_score_1_to_5": null
+  },
+  {
+    "pair_id": "lastname-pair2",
+    "strategy": "zero_shot",
+    "model_output": {
+      "conflicting_claim": "Paper A claims that vitamin D supplementation significantly reduces total cancer mortality, whereas Paper B claims that it does not reduce overall cancer mortality.",
+      "conflict_type": "contradictory_results",
+      "explanation": "Both papers conduct meta-analyses of randomized controlled trials to evaluate the effect of vitamin D supplementation on cancer mortality. Paper A concludes that supplementation significantly lowers total cancer mortality based on pooled trial data. In contrast, Paper B concludes that vitamin D supplementation does not reduce overall cancer mortality, differing in their pooled relative risk estimates and ultimate conclusions regarding overall mortality reduction."
+    },
+    "claim_correct": null,
+    "explanation_score_1_to_5": null
+  },
+  {
+    "pair_id": "lastname-pair2",
+    "strategy": "structured_comparison",
+    "model_output": {
+      "comparison": "Both papers investigate the effect of vitamin D supplementation on cancer outcomes using meta-analyses of randomized controlled trials. Paper A includes 26 RCTs and finds that vitamin D supplementation significantly reduces total cancer mortality (RR: 0.88). Paper B includes 12 RCTs (excluding trials combining vitamin D with calcium or recruiting participants with cancer at baseline) and concludes that vitamin D supplementation does not reduce overall cancer mortality (RR: 0.96).",
+      "conflicting_claim": "Whether vitamin D supplementation significantly reduces total/overall cancer mortality.",
+      "conflict_type": "methodological_disagreement",
+      "explanation": "The discrepancy between the two papers stems primarily from differences in their inclusion and exclusion criteria for randomized controlled trials. Paper A evaluates a broader set of 26 trials, including those where vitamin D was combined with calcium, whereas Paper B applies stricter filtering by excluding trials with calcium co-supplementation and participants with baseline cancer, resulting in a smaller pool of 12 trials. Consequently, Paper A reports a statistically significant reduction in total cancer mortality, while Paper B finds no significant overall effect."
+    },
+    "claim_correct": null,
+    "explanation_score_1_to_5": null
+  },
+  {
+    "pair_id": "lastname-pair3",
+    "strategy": "zero_shot",
+    "model_output": {
+      "conflicting_claim": "Paper A concludes that preregistered confirmatory analyses found no reliable evidence for the ego-depletion effect, whereas Paper B concludes that its multilab replication revealed a small and statistically significant ego depletion effect.",
+      "conflict_type": "contradictory_results",
+      "explanation": "Paper A conducted a large preregistered multilaboratory project (N = 3,531) and found a nonsignificant effect (d = 0.06), with Bayesian analyses favoring the null hypothesis. In contrast, Paper B conducted a multilab replication (N = 1,775) using specific tasks and found a small, statistically significant ego depletion effect (d = 0.10) that increased after data exclusions, supporting the existence of the effect."
+    },
+    "claim_correct": null,
+    "explanation_score_1_to_5": null
+  },
+  {
+    "pair_id": "lastname-pair3",
+    "strategy": "structured_comparison",
+    "model_output": {
+      "comparison": "Paper A conducted a large-scale preregistered multilab study (k = 36, N = 3,531) using a paradigmatic replication approach and found a nonsignificant ego-depletion effect (d = 0.06). Paper B conducted a preregistered multilab replication of a specific Stroop-antisaccade experiment across 12 labs (N = 1,775) and found a small but statistically significant ego-depletion effect (d = 0.10, increasing to d = 0.16 after exclusions).",
+      "conflicting_claim": "Paper A claims that preregistered analyses do not find evidence for a meaningful ego-depletion effect, whereas Paper B claims their multilab replication reveals a small, significant ego-depletion effect.",
+      "conflict_type": "contradictory_results",
+      "explanation": "Both papers set out to test the existence and magnitude of the ego-depletion effect using multilab preregistered designs, but they arrived at opposing conclusions regarding statistical significance. Paper A's confirmatory tests yielded a nonsignificant effect favoring the null hypothesis, while Paper B found a statistically significant, albeit small, effect. These differing outcomes contribute to the ongoing debate over the robustness and reliability of the ego-depletion phenomenon."
+    },
+    "claim_correct": null,
+    "explanation_score_1_to_5": null
+  }
+]

@@ -1,0 +1,49 @@
+{
+    "pair_id": "pair_02",
+    "domain": "medicine",
+    "paper_a": {
+        "title": "Association between vitamin D supplementation and cancer incidence and mortality: A trial sequential meta-analysis of randomized controlled trials",
+        "authors": [
+            "Zhangyou Guo",
+            "Ming Huang",
+            "Dandan Fan",
+            "Yuan Hong",
+            "Min Zhao",
+            "Rong Ding",
+            "Yao Cheng & Shigang Duan"
+        ],
+        "year": 2022,
+        "doi_or_url": "https://pubmed.ncbi.nlm.nih.gov/35352965/"
+    },
+    "paper_b": {
+        "title": "Association between Vitamin D Supplementation and Cancer Mortality: A Systematic Review and Meta-Analysis",
+        "authors": [
+            "Renjie Zhang",
+            "Yu Zhang",
+            "Zheran Liu",
+            "Yiyan Pei",
+            "Ping Xu",
+            "Weelic Chong",
+            "Yang Hai",
+            "Ling He",
+            "Yan He",
+            "Jiayi Yu",
+            "Jingjing Wang",
+            "Fang Fang",
+            "Xingchen Peng"
+        ],
+        "year": 2022,
+        "doi_or_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9367315/"
+    },
+    "conflicting_claim": "Vitamin D supplementation reduces overall cancer mortality in adults",
+    "conflict_type": "Contradictory results",
+    "evidence_a": {
+        "source": "Abstract and Page 5, Journal - 8431",
+        "findings": "The pooled estimate from the  meta-analysis showed a statistically significant reduction in total cancer mortality with vitamin D supplementation  The abstract reports that trial sequential analysis provided reliable evidence of a 10% relative-risk reduction."
+    },
+    "evidence_b": {
+        "source": "Abstract and Section 3.2",
+        "findings": "the Zhang et al. meta-analysis pooled six RCTs involving 61,882 participants and found no statistically significant reduction in cancer mortality. The abstract reaches the same conclusion"
+    },
+    "explanation": "The reviews included different trials and used different eligibility criteria Guo et al. included 15 trials in its cancer-mortality analysis, while Zhang et al. included six. These differences may explain their conflicting results"
+}

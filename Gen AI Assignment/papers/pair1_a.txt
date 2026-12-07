@@ -1,0 +1,47 @@
+The Costs and Benefits of Pair Programming
+Alistair Cockburn
+Humans and Technology
+7691 Dell Rd
+Salt Lake City, UT 84121, USA
+arc@acm.org 801.947.9277
+Laurie Williams
+University of Utah Computer Science
+50 S. Central Campus #3190
+Salt Lake City, UT 84112, USA
+william@cs.utah.edu 435.649.7931
+ABSTRACT
+Pair or collaborative programming is where two on programmers develop software side by side at
+one computer. Using interviews and controlled experiments, the authors investigated the costs
+and benefits of pair programming. They found that for a development-time cost of about 15%,
+pair programming improves design quality, reduces defects, reduces staffing risk, enhances
+technical skills, improves team communications and is considered more enjoyable at statistically
+significant levels.
+Keywords
+pair programming, collaborative programming, extreme programming, code reviews, people
+factors, collaborative programming
+ECONOMICS
+In 1999, a controlled experiment run by the second author at the University of Utah
+investigated the economics of pair programming. Advanced undergraduates in a Software
+Engineering course participated in the experiment. One third of the class coded class
+projects as they had for years – by themselves. The rest of the class completed their projects with
+a collaborative partner.  After the initial adjustment period in the first program (the “jelling” assignment), together the pairs only spent about 15% more time on the program than
+the individuals [4]. Development costs certainly do not double with pair programming! 
+Significantly, the resulting code has about 15% fewer defects [4]. (These results are statistically
+significant.) It shows the postdevelopment test cases the students passed for each program – essentially the percentage of the instructor’s test cases passed. The initial 15% increase in code development expense is recovered in the reduction in defects, as the following example illustrates. Let a program of 50,000 lines of code (LOC) be developed by a group of individual programmers
+and by a group of collaborative programmers. At a typical rate of 50 LOC/hour, the individuals
+will develop this code in 1000 hours. It will take the pairs 15% longer or 1150 hours -- a cost of 150 hours. Based on representative statistics reported in [7], programmers inject 100 defects
+per thousand lines of code.
+5 SATISFACTION
+A programmer comments,
+“It is psychologically soothing to be sure that that no major mistakes had been made . . . I find it
+reassuring to know that [partner] is constantly reviewing my code while I drive. I can be sure I had
+done a good job if someone else I trust had been watching and approved.”
+Another says,
+“It’s nice to celebrate with somebody when something works.”
+Students prefer the 15% overhead In the study previously discussed, the class was
+divided into two groups: an “individual” group in which solo programmers did all programming,
+and a “collaborative” group in which all programming was done in pairs. Each programming assignment cycle, the individuals were given one program to complete while the pairs were given two programs 
+to complete 
+
+6 DESIGN QUALITY
+In 1991 Nick Flor, a masters student of Cognitive Science, reported on distributed cognition in a collaborative programming pair he studied. Distributed cognition is a field of cognitive science based on the belief that “Anyone who has closely observed the practices of cognition is struck by the fact that the “mind” rarely works alone. The intelligences revealed through these practices are distributed – across minds, persons, and the symbolic and physical environment [1].” Flor recorded via video and audiotape the exchanges of two programmers working together on a software maintenance task. In [9], he correlated specific verbal and non-verbal behaviors of the two under study with known distributed cognition theories. One of these theories is “Searching Through Larger Spaces of Alternatives.”

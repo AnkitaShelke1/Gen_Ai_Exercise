@@ -1,0 +1,11 @@
+{
+  "pair_id": "lastname-pair3",
+  "strategy": "zero_shot",
+  "model_output": {
+    "conflicting_claim": "Paper A concludes that preregistered confirmatory analyses found no reliable evidence for the ego-depletion effect, whereas Paper B concludes that its multilab replication revealed a small and statistically significant ego depletion effect.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A conducted a large preregistered multilaboratory project (N = 3,531) and found a nonsignificant effect (d = 0.06), with Bayesian analyses favoring the null hypothesis. In contrast, Paper B conducted a multilab replication (N = 1,775) using specific tasks and found a small, statistically significant ego depletion effect (d = 0.10) that increased after data exclusions, supporting the existence of the effect."
+  },
+  "claim_correct": null,
+  "explanation_score_1_to_5": null
+}

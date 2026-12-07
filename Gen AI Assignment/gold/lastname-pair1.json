@@ -1,0 +1,44 @@
+{
+    "pair_id": "pair_01",
+    "domain": "computer science",
+    "paper_a": {
+        "title": "The costs and Benefits of Pair programming",
+        "authors": [
+            "Alistair Cockburn",
+            "Laurie Williams"
+        ],
+        "year": 2000,
+        "doi_or_url": "https://www.researchgate.net/publication/2333697_The_Costs_and_Benefits_of_Pair_Programming"
+    },
+    "paper_b": {
+        "title": "Evaluating Pair Programming with Respect to System Complexity and Programmer Expertise",
+        "authors": [
+            "Erik Arisholm",
+            "Hans Gallis",
+            "Tore Dyba",
+            "Dag I.K. Sjoberg"
+        ],
+        "year": 2007,
+        "doi_or_url": "https://www.researchgate.net/publication/3189715_Evaluating_Pair_Programming_with_Respect_to_System_Complexity_and_Programmer_Expertise"
+    },
+    "conflicting_claim": "Paper A reports generally positive effects on pair programming with improved software quality and less defects with approximately 15% additional development time. Paper B finds no significant overall improvement in development duration or correctness and reports 84% increase in development effort",
+    "conflict_type": "methodological_disagreement",
+    "evidence_a": {
+        "source": "Abstract and Section 4 - Economics, Section 5 - Satisfaction, Section 6 - Design Quality",
+        "findings": [
+            "Pair programming requires approximately 15% additional development time",
+            "Collaborative programmers produced approximately 15% fewer defects",
+            "Pair programming improves design quality and programmer satisfaction"
+        ]
+    },
+    "evidence_b": {
+        "source": "Introduction and Section 4.1",
+        "findings": [
+            "No statistically significant overall improvement in duration or correctness",
+            "Overall, Pair Programming resulted in an 84% increase in effort on the ",
+            "For Complex Systems, correctness increased by 48%",
+            "For simple systems, duration increased by 20%"
+        ]
+    },
+    "explanation": "The disagreement arises because the studies report different overall benefits of pair programming under different experimental conditions. Paper A presents evidence supporting its general benefits while Paper B demonstrates that these benefits are dependent on systems complexity and programmer expertise.Paper B demonstrates that these benefits are dependent on systems complexity and programmer expertise"
+}
